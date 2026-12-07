@@ -1,10 +1,10 @@
-a45f45bc8611aff0acef30aa70f9cde1 *DESCRIPTION
+b1817841610a9dd42ac2f147d1156ffa *DESCRIPTION
 12c8a60c0fce8fa6da9ca1df55bf09fc *NAMESPACE
 f57752f9477b89a9e345ccb5e2e54a2e *NEWS.md
 a27722d5f6af968264ac6af7bf3cb097 *R/getProxy.R
 2a84537cefef0266b27216aeaad125a5 *R/zzz.R
-c86122d5c030f5fe826053079ba682fd *README.md
-3269c1a857cfcc7d664e1ca98f817cd8 *build/partial.rdb
+20a9accd8011227559e67068f8ccae3e *README.md
+df609a08fd37d325c5a3f49b3f178632 *build/partial.rdb
 fd8445c2f98a7eef75fdb1e202de6132 *inst/logo/getProxy.png
 1ccf456a8d4f52d77599e523ab25664d *man/getProxy-package.Rd
-13cd356e4ba0e0da8bfae97ec36f7d12 *man/getProxy.Rd
+1a30af6267f2fc81a1c9b33d310271c7 *man/getProxy.Rd

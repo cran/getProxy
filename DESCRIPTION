@@ -1,21 +1,22 @@
 Package: getProxy
 Type: Package
 Title: Get Free Proxy IP and Port
-Version: 1.13
-Date: 2022-01-05
-Author: Alexey Seleznev <selesnow@gmail.com>
-Maintainer: Alexey Seleznev <selesnow@gmail.com>
+Version: 1.14.4
+Date: 2026-12-07
+Authors@R: person("Alexey", "Seleznev", role = c("aut", "cre"), email = "selesnow@gmail.com")
 Description: Allows get address and port 
 	of the free proxy server, from one of two services
-	<http://gimmeproxy.com/> or <https://getproxylist.com/>. 
+	<https://gimmeproxy.com/docs> or <https://getproxylist.com/>. 
 	And it's easy to redirect your Internet connection through
 	a proxy server.
 Depends: R (>= 3.5.0)
 BugReports: https://github.com/selesnow/getProxy/issues
 Imports: httr, cli
-URL: https://selesnow.github.io/getProxy/
+URL: https://alexey-seleznev.pro/getProxy/
 License: GPL-2
 NeedsCompilation: no
-Packaged: 2022-01-05 13:48:47 UTC; Alsey
+Packaged: 2026-12-07 11:30:18 UTC; User
+Author: Alexey Seleznev [aut, cre]
+Maintainer: Alexey Seleznev <selesnow@gmail.com>
 Repository: CRAN
-Date/Publication: 2022-01-05 16:00:05 UTC
+Date/Publication: 2026-12-07 15:20:02 UTC
